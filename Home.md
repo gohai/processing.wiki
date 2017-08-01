@@ -61,7 +61,7 @@ Install the following libraries in the Library Manager: _GL Video_, _OpenCV for 
       }
     }
 
-Besides faces, the OpenCV library also comes with these other classifiers that can be experimented with: OpenCV.CASCADE_CLOCK, OpenCV.CASCADE_EYE, OpenCV.CASCADE_FULLBODY, OpenCV.CASCADE_LOWERBODY, OpenCV.CASCADE_MOUTH, OpenCV.CASCADE_NOSE, OpenCV.CASCADE_PEDESTRIAN, OpenCV.CASCADE_PEDESTRIANS, OpenCV.CASCADE_PROFILEFACE, OpenCV.CASCADE_RIGHT_EAR, OpenCV.CASCADE_UPPERBODY
+_Besides faces, the OpenCV library also comes with these other classifiers that can be experimented with: OpenCV.CASCADE_CLOCK, OpenCV.CASCADE_EYE, OpenCV.CASCADE_FULLBODY, OpenCV.CASCADE_LOWERBODY, OpenCV.CASCADE_MOUTH, OpenCV.CASCADE_NOSE, OpenCV.CASCADE_PEDESTRIAN, OpenCV.CASCADE_PEDESTRIANS, OpenCV.CASCADE_PROFILEFACE, OpenCV.CASCADE_RIGHT_EAR, OpenCV.CASCADE_UPPERBODY_
 
 ### React to physical buttons or switches
 
