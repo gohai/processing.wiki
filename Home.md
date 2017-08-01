@@ -159,4 +159,4 @@ _Note: For bigger LEDs this will most likely work even without a resistor withou
 
 ### Detecting the presence of magnets
 
-Works like , but just using a small glass tube, which conducts when a permanent magnet is nearby. (Very handy.)
+Works like [buttons and switches](#reacting-to-physical-buttons-or-switches), but just using a small glass tube, which conducts when a permanent magnet is nearby. (Very handy.)
