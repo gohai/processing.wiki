@@ -1,6 +1,6 @@
 ## Recipes
 
-### Use the LCD panel
+### Using the LCD panel
 
 In Processing, see: _File_ > _Examples…_ > _Libraries_ > _Hardware I/O_ > **I2CScreen**
 
@@ -10,7 +10,7 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
 
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/small-displays-ex1-wiring2.png)
 
-### Make the Pi say something
+### Making the Pi say something
 
     void say(String what) {
       Process p = exec("/bin/sh", "-c", "pico2wave -w /tmp/out.wav \"" + what + "\" && aplay /tmp/out.wav");
@@ -63,7 +63,7 @@ Install the following libraries in the Library Manager: _GL Video_, _OpenCV for 
 
 _Besides faces, the OpenCV library also comes with these other classifiers that can be experimented with: OpenCV.CASCADE_CLOCK, OpenCV.CASCADE_EYE, OpenCV.CASCADE_FULLBODY, OpenCV.CASCADE_LOWERBODY, OpenCV.CASCADE_MOUTH, OpenCV.CASCADE_NOSE, OpenCV.CASCADE_PEDESTRIAN, OpenCV.CASCADE_PEDESTRIANS, OpenCV.CASCADE_PROFILEFACE, OpenCV.CASCADE_RIGHT_EAR, OpenCV.CASCADE_UPPERBODY_
 
-### React to physical buttons or switches
+### Reacting to physical buttons or switches
 
     import processing.io.*;
 
@@ -83,7 +83,7 @@ _Besides faces, the OpenCV library also comes with these other classifiers that 
 
 _Note: With nothing else connected, certain pins will read back as HIGH (because of an internal pull-up resistor), while others will read back as LOW (because of an internal pull-down resistor). Before using other pins than used in the example above, have a look at [this diagram](http://exploringrpi.com/wp-content/uploads/2016/06/188681-c06f001.png) to see which is the case._
 
-### Light LEDs
+### Lighting LEDs
 
     import processing.io.*;
     
