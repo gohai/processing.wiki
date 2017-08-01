@@ -111,4 +111,22 @@ _Note: For bigger LEDs this will most likely work even without a resistor withou
 
 ### Moving small servo motors
 
+    import processing.io.*;
+    
+    SoftwareServo servo;
+    
+    void setup() {
+      size(300, 100);
+      servo = new SoftwareServo(this);
+      servo.attach(17);
+    }
+    
+    void draw() {
+      background(255);
+      float angle = 90 + sin(frameCount/100.0) * 85;
+      servo.write(angle);
+      float x = map(angle, 0, 180, 0, width);
+      line(x, 0, x, height);
+    }
+
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex17-wiring2.png)
