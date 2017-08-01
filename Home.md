@@ -11,3 +11,7 @@ Well, hello there, _Hackers and Designers_!
 [[Tell a story using text-to-speech|Recipes#making-the-pi-say-something]]
 
 [[Exchange messages with other sketches in the local network, in a peer-to-peer way|Recipes#talking-with-other-sketches-on-the-local-network]]
+
+[[Detecting bodies using the camera module and computer vision|Recipes#detecting-faces-using-the-camera-module]]
+
+[[Reacting to physical buttons or switches|Recipes#reacting-to-physical-buttons-or-switches]]
