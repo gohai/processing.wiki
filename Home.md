@@ -8,6 +8,8 @@ Well, hello there, _Hackers and Designers_!
 
 [[Draw something on the LCD display|Recipes#using-the-lcd-panel]]
 
+[[With added dithering|Recipes#using-dithering-for-half-tone-graphics]]
+
 [[Tell a story using text-to-speech|Recipes#making-the-pi-say-something]]
 
 [[Exchange messages with other sketches in the local network, in a peer-to-peer way|Recipes#talking-with-other-sketches-on-the-local-network]]
