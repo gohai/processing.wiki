@@ -21,13 +21,16 @@
 * In Processing:
 
   _Processing_ > _Preferences…_
-  Click the link to the preferences.txt file towards the bottom of the dialog
+  
+  Click the link to the `preferences.txt` file towards the bottom of the dialog
+
   A Finder window should open
 
 * Close Processing completely
-  e.g. via Processing > Quit Processing
 
-* Open the preferences.txt file in a text editor
+  e.g. via _Processing_ > _Quit Processing_
+
+* Open the `preferences.txt` file in a text editor
 
 * Find the line starting with `gohai.uploadtopi.hostname=` and replace the value with the IP address or hostname you want to work with
 
