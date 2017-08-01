@@ -6,6 +6,8 @@ In Processing, see: _File_ > _Examples…_ > _Libraries_ > _Hardware I/O_ > **I2
 
 What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modify `draw` to change what gets shown. For a listing of Processing's drawing functions, have a look at the [Reference](https://processing.org/reference/).
 
+![](https://sukzessiv.net/~gohai/p5-arm/recipes/small-displays-ex1-wiring2.png)
+
 ### Make the Pi say something
 
     void say(String what) {
