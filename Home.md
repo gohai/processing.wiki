@@ -25,7 +25,9 @@ Well, hello there, _Hackers and Designers_!
 ## Other useful links
 
 [[The Processing Reference|https://processing.org/reference/]] _enumerates the language and all drawing commands_
+
 [[Reference for the Hardware I/O library|https://processing.org/reference/libraries/io/index.html]] _for everything physical computing_
+
 [[Raspberry Pi Pinout|https://pinout.xyz/]] _shows the GPIO number for pins, and where the +3.3V and GND pins are_
 
 ## SSH access
