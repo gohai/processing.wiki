@@ -10,6 +10,56 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
 
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/small-displays-ex1-wiring2.png)
 
+### Using dithering for half-tone graphics
+
+Since the LCD can display pixels in black and white only, the following function helps us out with [[Atkinson dithering|http://www.tannerhelland.com/4660/dithering-eleven-algorithms-source-code/]]:
+
+    void dither(PImage img) {
+      img.loadPixels();
+    
+      for (int y=0; y < img.height; y++) {
+        for (int x=0; x < img.width; x++) {
+          // set current pixel and error
+          float bright = brightness(img.pixels[y*img.width+x]);
+          float err;
+          if (bright <= 127) {
+            img.pixels[y*img.width+x] = 0x000000;
+            err = bright;
+          } else {
+            img.pixels[y*img.width+x] = 0xffffff;
+            err = bright-255;
+          }
+          // distribute error
+          int offsets[][] = new int[][]{{1, 0}, {2, 0}, {-1, 1}, {0, 1}, {1, 1}, {0, 2}};
+          for (int i=0; i < offsets.length; i++) {
+            int x2 = x + offsets[i][0];
+            int y2 = y + offsets[i][1];
+            if (x2 < img.width && y2 < img.height) {
+              float bright2 = brightness(img.pixels[y2*img.width+x2]);
+              bright2 += err * 0.125;
+              bright2 = constrain(bright2, 0.0, 255.0);
+              img.pixels[y2*img.width+x2] = color(bright2);
+            }
+          }
+        }
+      }
+    
+      img.updatePixels();
+    }
+
+You can use it like this:
+
+    void draw() {
+      // regular drawing code goes here
+    
+      // this makes a copy of what was drawn so far
+      PImage bw = get();
+      // convert it to black & white
+      dither(bw);
+      // and send it to the LCD
+      oled.sendImage(bw);
+    }
+
 ### Making the Pi say something
 
     void say(String what) {
