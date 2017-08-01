@@ -12,15 +12,17 @@ Well, hello there, _Hackers and Designers_!
 
 [[Exchange messages with other sketches in the local network, in a peer-to-peer way|Recipes#talking-with-other-sketches-on-the-local-network]]
 
-[[Detecting bodies using the camera module and computer vision|Recipes#detecting-faces-using-the-camera-module]]
+[[Detect bodies using the camera module and computer vision|Recipes#detecting-faces-using-the-camera-module]]
 
-[[Reacting to physical buttons or switches|Recipes#reacting-to-physical-buttons-or-switches]]
+[[React to physical buttons or switches|Recipes#reacting-to-physical-buttons-or-switches]]
 
-[[No physical computing without lighting LEDs!|Recipes#lighting-leds]]
+[[No physical computing without lighting LEDs!!!|Recipes#lighting-leds]]
 
-[[Using small servo motors|Recipes#moving-small-servo-motors]]
+[[Use small servo motors|Recipes#moving-small-servo-motors]]
 
-[[Detecting the presence of magnets|Recipes#detecting-the-presence-of-magnets]]
+[[Detect the presence of magnets|Recipes#detecting-the-presence-of-magnets]]
+
+[[Use a receipt (thermal) printer|]] (we only got one)
 
 ## Other useful links
 
