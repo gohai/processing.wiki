@@ -18,7 +18,7 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
       }
     }
 
-### Reacting to physical buttons or switches
+### React to physical buttons or switches
 
     import processing.io.*;
 
@@ -35,3 +35,8 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
     }
 
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex4-wiring.png)
+
+_Note: With nothing else connected, certain pins will read back as HIGH (because of an internal pull-up resistor), while others will read back as LOW (because of an internal pull-down resistor). Before using other pins than used in the example above, have a look at [this diagram](http://exploringrpi.com/wp-content/uploads/2016/06/188681-c06f001.png) to see which is the case._
+
+### Light LEDs
+
