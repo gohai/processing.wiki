@@ -108,3 +108,7 @@ _Note: With nothing else connected, certain pins will read back as HIGH (because
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex1-wiring.png)
 
 _Note: For bigger LEDs this will most likely work even without a resistor without problems._
+
+### Moving small servo motors
+
+![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex17-wiring2.png)
