@@ -20,6 +20,47 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
       }
     }
 
+### Detecting faces using the camera module
+
+Install the following libraries in the Library Manager: _GL Video_, _OpenCV for Processing_
+
+    import gohai.glvideo.*;
+    import gab.opencv.*;
+    import java.awt.Rectangle;
+
+    GLCapture camera;
+    OpenCV opencv;
+
+    void setup() {
+      size(320, 240, P2D);
+      // start the camera
+      String[] devices = GLCapture.list();
+      camera = new GLCapture(this, devices[0], 320, 240, 25);
+      camera.start();
+      // load OpenCV
+      opencv = new OpenCV(this, 320, 240);
+      opencv.loadCascade(OpenCV.CASCADE_FRONTALFACE);  
+    }
+    
+    void draw() {
+      background(0);
+      if (camera.available()) {
+        camera.read();
+        opencv.loadImage(camera);
+        image(camera, 0, 0);
+      }
+    
+      Rectangle[] faces = opencv.detect();
+      println(faces.length + " faces detected");
+
+      // you can get the positions by looking through the faces array like so
+      for (int i=0; i < faces.length; i++) {
+        int x = faces[i].x + faces[i].width/2;
+        int y = faces[i].y + faces[i].height/2;
+        println("There is a face at " + x + "/" + y);
+      }
+    }
+
 ### React to physical buttons or switches
 
     import processing.io.*;
