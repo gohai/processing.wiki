@@ -22,7 +22,7 @@ Well, hello there, _Hackers and Designers_!
 
 [[Detect the presence of magnets|Recipes#detecting-the-presence-of-magnets]]
 
-[[Use a receipt (thermal) printer|]] (we only got one)
+[[Use a receipt (thermal) printer|Recipes#using-a-receipt-printer]] (we only got one)
 
 ## Other useful links
 
