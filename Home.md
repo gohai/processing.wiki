@@ -20,6 +20,32 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
       }
     }
 
+### Talking with other sketches on the local network
+
+Install the following libraries in the Library Manager: _UDP_
+
+    import hypermedia.net.*;
+    
+    UDP udp;
+    
+    void setup() {
+      // 6000 is the port number, this could be a different one, but needs to be > 1024
+      udp = new UDP(this, 6000);
+      udp.listen(true);
+      // this sends "Hello" to everyone else on the local network that is listening
+      udp.send("Hello", "192.168.2.255", 6000);
+    }
+    
+    void mousePressed() {
+      udp.send("Hello again", "192.168.2.255", 6000);
+    }
+    
+    void receive(byte[] data, String ip, int port) {
+      // this gets called when a message got received
+      String msg = new String(data);
+      println(ip + " said: " + msg);
+    }
+
 ### Detecting faces using the camera module
 
 Install the following libraries in the Library Manager: _GL Video_, _OpenCV for Processing_
