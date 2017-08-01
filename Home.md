@@ -15,3 +15,19 @@ Well, hello there, _Hackers and Designers_!
 [[Detecting bodies using the camera module and computer vision|Recipes#detecting-faces-using-the-camera-module]]
 
 [[Reacting to physical buttons or switches|Recipes#reacting-to-physical-buttons-or-switches]]
+
+[[No physical computing without lighting LEDs!|Recipes#lighting-leds]]
+
+[[Using small servo motors|Recipes#moving-small-servo-motors]]
+
+[[Detecting the presence of magnets|Recipes#detecting-the-presence-of-magnets]]
+
+## Other useful links
+
+[[The Processing Reference|https://processing.org/reference/]] _enumerates the language and all drawing commands_
+[[Reference for the Hardware I/O library|https://processing.org/reference/libraries/io/index.html]] _for everything physical computing_
+[[Raspberry Pi Pinout|https://pinout.xyz/]] _shows the GPIO number for pins, and where the +3.3V and GND pins are_
+
+## SSH access
+
+The Raspberry Pi computers are using the default username `pi` and password `raspberry`. Have fun!
