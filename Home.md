@@ -17,3 +17,21 @@ What is inside `draw` gets copied to the LCD, using the `sendImage` method. Modi
       } catch (Exception e) {
       }
     }
+
+### Reacting to physical buttons or switches
+
+    import processing.io.*;
+
+    void setup() {
+      GPIO.pinMode(4, GPIO.INPUT);
+    }
+    
+    void draw() {
+      if (GPIO.digitalRead(4) == GPIO.LOW) {
+        println("Button pressed");
+      } else {
+        println("Button not pressed");
+      }
+    }
+
+![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex4-wiring.png)
