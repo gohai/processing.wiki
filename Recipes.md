@@ -162,3 +162,13 @@ _Note: For bigger LEDs this will most likely work even without a resistor withou
 Works like [buttons and switches](#reacting-to-physical-buttons-or-switches), but just using a small glass tube, which conducts when a permanent magnet is nearby. (Very handy.)
 
 ![](https://standexelectronics.com/wp-content/uploads/reed-switch-ksk-1a52-sm.png)
+
+### Using a receipt printer
+
+Install the following libraries in the Library Manager: _Simple Receipt Printer_
+
+In Processing, see: _File_ > _Examples…_ > _Contributed Libraries_ > _Simple Receipt Printer_ > **ReceiptPrinter**
+
+For best results, use a 9V or 12V power supply.
+
+![](https://sukzessiv.net/~gohai/p5-arm/recipes/small-displays-ex8-wiring.png)
