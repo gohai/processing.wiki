@@ -156,3 +156,7 @@ _Note: For bigger LEDs this will most likely work even without a resistor withou
     }
 
 ![](https://sukzessiv.net/~gohai/p5-arm/recipes/hardware-io-ex17-wiring2.png)
+
+### Detecting the presence of magnets
+
+Works like , but just using a small glass tube, which conducts when a permanent magnet is nearby. (Very handy.)
