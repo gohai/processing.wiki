@@ -6,3 +6,8 @@ Well, hello there, _Hackers and Designers_!
 
 ## Great, that worked. And now?
 
+[[Draw something on the LCD display|Recipes#using-the-lcd-panel]]
+
+[[Tell a story using text-to-speech|Recipes#making-the-pi-say-something]]
+
+[[Exchange messages with other sketches in the local network, in a peer-to-peer way|Recipes#talking-with-other-sketches-on-the-local-network]]
