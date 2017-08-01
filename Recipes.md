@@ -56,6 +56,7 @@ You can use it like this:
       PImage bw = get();
       // convert it to black & white
       dither(bw);
+      image(bw, 0, 0);
       // and send it to the LCD
       oled.sendImage(bw);
     }
