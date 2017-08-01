@@ -1,4 +1,4 @@
-Well, hello there, Hackers and Designers!
+Well, hello there, _Hackers and Designers_!
 
 ## Getting started
 
