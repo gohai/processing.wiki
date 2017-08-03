@@ -97,6 +97,8 @@ Install the following libraries in the Library Manager: _UDP_
       println(ip + " said: " + msg);
     }
 
+[[https://pastebin.com/jcTRiR6w|https://pastebin.com/jcTRiR6w]]
+
 ### Detecting faces using the camera module
 
 Install the following libraries in the Library Manager: _GL Video_, _OpenCV for Processing_
