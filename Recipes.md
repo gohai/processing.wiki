@@ -200,7 +200,7 @@ _Note: For bigger LEDs this will most likely work even without a resistor withou
     void setup() {
       size(300, 100);
       servo = new SoftwareServo(this);
-      servo.attach(17);
+      servo.attach(4);
     }
     
     void draw() {
