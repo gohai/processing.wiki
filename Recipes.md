@@ -64,9 +64,17 @@ You can use it like this:
 ### Making the Pi say something
 
     void say(String what) {
-      Process p = exec("/bin/sh", "-c", "pico2wave -w /tmp/out.wav \"" + what + "\" && aplay /tmp/out.wav");
+      Process p;
       try {
-        p.waitFor();
+        if (PApplet.platform == MACOSX) {
+          p = exec("/bin/sh", "-c", "say \"" + what + "\"");
+          p.waitFor();
+        } else if (PApplet.platform == LINUX) {
+          p = exec("/bin/sh", "-c", "pico2wave -w /tmp/out.wav \"" + what + "\" && aplay /tmp/out.wav");
+          p.waitFor();
+        } else if (PApplet.platform == WINDOWS) {
+          println(what);
+        }
       } catch (Exception e) {
       }
     }
