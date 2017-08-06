@@ -87,6 +87,9 @@ Install the following libraries in the Library Manager: _UDP_
       udp.send("Hello", "192.168.2.255", 6000);
     }
     
+    void draw() {
+    }
+    
     void mousePressed() {
       udp.send("Hello again", "192.168.2.255", 6000);
     }
